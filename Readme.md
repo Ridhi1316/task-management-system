@@ -15,6 +15,9 @@ A full-stack Task Management application where users can register, log in using 
 ### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
+### Dashboard - Next Page
+![Dashboard](screenshots/dashboard2.png)
+
 
 ##  Tech Stack
 
